@@ -10,7 +10,7 @@ import time
 import torch.nn as nn
 
 from typing import List
-from torchtext.data import Dataset
+from signjoey.compat_torchtext import Dataset
 from signjoey.loss import XentLoss
 from signjoey.helpers import (
     bpe_postprocess,

@@ -2,8 +2,8 @@
 """
 Data module
 """
-from torchtext import data
-from torchtext.data import Field, RawField
+from signjoey import compat_torchtext as data
+from signjoey.compat_torchtext import Field, RawField
 from typing import List, Tuple
 import pickle
 import gzip

@@ -7,8 +7,8 @@ import sys
 import random
 
 import torch
-from torchtext import data
-from torchtext.data import Dataset, Iterator
+from signjoey import compat_torchtext as data
+from signjoey.compat_torchtext import Dataset, Iterator
 import socket
 from signjoey.dataset import SignTranslationDataset
 from signjoey.vocabulary import (

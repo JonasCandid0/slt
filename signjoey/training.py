@@ -32,7 +32,7 @@ from signjoey.metrics import wer_single
 from signjoey.vocabulary import SIL_TOKEN
 from torch import Tensor
 from torch.utils.tensorboard import SummaryWriter
-from torchtext.data import Dataset
+from signjoey.compat_torchtext import Dataset
 from typing import List, Dict
 
 

@@ -17,7 +17,7 @@ import numpy as np
 
 import torch
 from torch import nn, Tensor
-from torchtext.data import Dataset
+from signjoey.compat_torchtext import Dataset
 import yaml
 from signjoey.vocabulary import GlossVocabulary, TextVocabulary
 
