@@ -6,3 +6,4 @@
 # resultados: nao versionar checkpoints nem tensorboard
 resultados/**/*.ckpt
 resultados/**/tensorboard/
+resultados/**/*.pkl
