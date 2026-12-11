@@ -1,0 +1,164 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796956546.501225 3391906 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-10 23:36:01,025 - ------------------------------------------------------------
+2026-12-10 23:36:01,025 - [DEV] partition [RECOGNITION] experiment [BW]: 1
+2026-12-10 23:36:09,321 - finished in 8.2960s 
+2026-12-10 23:36:09,321 - ************************************************************
+2026-12-10 23:36:09,321 - [DEV] partition [RECOGNITION] results:
+	New Best CTC Decode Beam Size: 1
+	WER 48.09	(DEL: 42.27,	INS: 1.01,	SUB: 4.80)
+2026-12-10 23:36:09,321 - ************************************************************
+2026-12-10 23:36:09,321 - ------------------------------------------------------------
+2026-12-10 23:36:09,321 - [DEV] partition [RECOGNITION] experiment [BW]: 2
+2026-12-10 23:36:22,194 - finished in 12.8725s 
+2026-12-10 23:36:22,194 - ************************************************************
+2026-12-10 23:36:22,194 - [DEV] partition [RECOGNITION] results:
+	New Best CTC Decode Beam Size: 2
+	WER 43.66	(DEL: 36.30,	INS: 1.47,	SUB: 5.90)
+2026-12-10 23:36:22,194 - ************************************************************
+2026-12-10 23:36:22,194 - ------------------------------------------------------------
+2026-12-10 23:36:22,194 - [DEV] partition [RECOGNITION] experiment [BW]: 3
+2026-12-10 23:36:41,148 - finished in 18.9542s 
+2026-12-10 23:36:41,148 - ************************************************************
+2026-12-10 23:36:41,148 - [DEV] partition [RECOGNITION] results:
+	New Best CTC Decode Beam Size: 3
+	WER 41.69	(DEL: 33.76,	INS: 1.63,	SUB: 6.30)
+2026-12-10 23:36:41,148 - ************************************************************
+2026-12-10 23:36:41,148 - ------------------------------------------------------------
+2026-12-10 23:36:41,148 - [DEV] partition [RECOGNITION] experiment [BW]: 4
+2026-12-10 23:37:05,820 - finished in 24.6722s 
+2026-12-10 23:37:05,820 - ************************************************************
+2026-12-10 23:37:05,820 - [DEV] partition [RECOGNITION] results:
+	New Best CTC Decode Beam Size: 4
+	WER 41.50	(DEL: 33.47,	INS: 1.73,	SUB: 6.30)
+2026-12-10 23:37:05,820 - ************************************************************
+2026-12-10 23:37:05,820 - ------------------------------------------------------------
+2026-12-10 23:37:05,820 - [DEV] partition [RECOGNITION] experiment [BW]: 5
+2026-12-10 23:37:37,044 - finished in 31.2233s 
+2026-12-10 23:37:37,044 - ************************************************************
+2026-12-10 23:37:37,044 - [DEV] partition [RECOGNITION] results:
+	New Best CTC Decode Beam Size: 5
+	WER 41.10	(DEL: 32.99,	INS: 1.71,	SUB: 6.41)
+2026-12-10 23:37:37,044 - ************************************************************
+2026-12-10 23:37:37,044 - ------------------------------------------------------------
+2026-12-10 23:37:37,044 - [DEV] partition [RECOGNITION] experiment [BW]: 6
+2026-12-10 23:38:14,941 - finished in 37.8971s 
+2026-12-10 23:38:14,941 - ************************************************************
+2026-12-10 23:38:14,941 - [DEV] partition [RECOGNITION] results:
+	New Best CTC Decode Beam Size: 6
+	WER 41.07	(DEL: 32.85,	INS: 1.73,	SUB: 6.49)
+2026-12-10 23:38:14,941 - ************************************************************
+2026-12-10 23:38:14,941 - ------------------------------------------------------------
+2026-12-10 23:38:14,941 - [DEV] partition [RECOGNITION] experiment [BW]: 7
+2026-12-10 23:38:58,176 - finished in 43.2350s 
+2026-12-10 23:38:58,176 - ************************************************************
+2026-12-10 23:38:58,176 - [DEV] partition [RECOGNITION] results:
+	New Best CTC Decode Beam Size: 7
+	WER 40.97	(DEL: 32.64,	INS: 1.79,	SUB: 6.54)
+2026-12-10 23:38:58,176 - ************************************************************
+2026-12-10 23:38:58,176 - ------------------------------------------------------------
+2026-12-10 23:38:58,176 - [DEV] partition [RECOGNITION] experiment [BW]: 8
+2026-12-10 23:39:47,509 - finished in 49.3324s 
+2026-12-10 23:39:47,509 - ************************************************************
+2026-12-10 23:39:47,509 - [DEV] partition [RECOGNITION] results:
+	New Best CTC Decode Beam Size: 8
+	WER 40.81	(DEL: 32.53,	INS: 1.76,	SUB: 6.51)
+2026-12-10 23:39:47,509 - ************************************************************
+2026-12-10 23:39:47,509 - ------------------------------------------------------------
+2026-12-10 23:39:47,509 - [DEV] partition [RECOGNITION] experiment [BW]: 9
+2026-12-10 23:40:42,944 - finished in 55.4352s 
+2026-12-10 23:40:42,944 - ************************************************************
+2026-12-10 23:40:42,944 - [DEV] partition [RECOGNITION] results:
+	New Best CTC Decode Beam Size: 9
+	WER 40.75	(DEL: 32.45,	INS: 1.73,	SUB: 6.57)
+2026-12-10 23:40:42,944 - ************************************************************
+2026-12-10 23:40:42,944 - ------------------------------------------------------------
+2026-12-10 23:40:42,944 - [DEV] partition [RECOGNITION] experiment [BW]: 10
+2026-12-10 23:41:45,644 - finished in 62.6993s 
+2026-12-10 23:41:45,644 - ************************************************************
+2026-12-10 23:41:45,644 - [DEV] partition [RECOGNITION] results:
+	New Best CTC Decode Beam Size: 10
+	WER 40.65	(DEL: 32.32,	INS: 1.76,	SUB: 6.57)
+2026-12-10 23:41:45,644 - ************************************************************
+2026-12-10 23:41:45,644 - ============================================================
+2026-12-10 23:41:53,517 - [DEV] partition [Translation] results:
+	New Best Translation Beam Size: 1 and Alpha: -1
+	BLEU-4 20.04	(BLEU-1: 46.10,	BLEU-2: 32.55,	BLEU-3: 24.91,	BLEU-4: 20.04)
+	CHRF 43.79	ROUGE 45.67
+2026-12-10 23:41:53,517 - ------------------------------------------------------------
+2026-12-10 23:42:51,303 - [DEV] partition [Translation] results:
+	New Best Translation Beam Size: 2 and Alpha: -1
+	BLEU-4 20.83	(BLEU-1: 46.06,	BLEU-2: 32.93,	BLEU-3: 25.51,	BLEU-4: 20.83)
+	CHRF 43.84	ROUGE 46.82
+2026-12-10 23:42:51,303 - ------------------------------------------------------------
+2026-12-10 23:43:07,507 - [DEV] partition [Translation] results:
+	New Best Translation Beam Size: 2 and Alpha: 1
+	BLEU-4 20.85	(BLEU-1: 46.22,	BLEU-2: 33.03,	BLEU-3: 25.56,	BLEU-4: 20.85)
+	CHRF 43.90	ROUGE 46.71
+2026-12-10 23:43:07,507 - ------------------------------------------------------------
+2026-12-10 23:43:15,568 - [DEV] partition [Translation] results:
+	New Best Translation Beam Size: 2 and Alpha: 2
+	BLEU-4 20.90	(BLEU-1: 46.32,	BLEU-2: 33.09,	BLEU-3: 25.62,	BLEU-4: 20.90)
+	CHRF 43.96	ROUGE 46.68
+2026-12-10 23:43:15,568 - ------------------------------------------------------------
+2026-12-10 23:43:23,636 - [DEV] partition [Translation] results:
+	New Best Translation Beam Size: 2 and Alpha: 3
+	BLEU-4 20.96	(BLEU-1: 46.39,	BLEU-2: 33.15,	BLEU-3: 25.68,	BLEU-4: 20.96)
+	CHRF 43.95	ROUGE 46.65
+2026-12-10 23:43:23,636 - ------------------------------------------------------------
+2026-12-10 23:44:04,648 - [DEV] partition [Translation] results:
+	New Best Translation Beam Size: 3 and Alpha: 1
+	BLEU-4 21.03	(BLEU-1: 46.20,	BLEU-2: 33.11,	BLEU-3: 25.73,	BLEU-4: 21.03)
+	CHRF 43.86	ROUGE 46.71
+2026-12-10 23:44:04,648 - ------------------------------------------------------------
+2026-12-10 23:44:12,910 - [DEV] partition [Translation] results:
+	New Best Translation Beam Size: 3 and Alpha: 2
+	BLEU-4 21.05	(BLEU-1: 46.25,	BLEU-2: 33.14,	BLEU-3: 25.75,	BLEU-4: 21.05)
+	CHRF 43.86	ROUGE 46.64
+2026-12-10 23:44:12,911 - ------------------------------------------------------------
+2026-12-10 23:44:29,546 - [DEV] partition [Translation] results:
+	New Best Translation Beam Size: 3 and Alpha: 4
+	BLEU-4 21.06	(BLEU-1: 46.29,	BLEU-2: 33.17,	BLEU-3: 25.77,	BLEU-4: 21.06)
+	CHRF 43.84	ROUGE 46.53
+2026-12-10 23:44:29,546 - ------------------------------------------------------------
+2026-12-10 23:44:37,844 - [DEV] partition [Translation] results:
+	New Best Translation Beam Size: 3 and Alpha: 5
+	BLEU-4 21.06	(BLEU-1: 46.32,	BLEU-2: 33.19,	BLEU-3: 25.77,	BLEU-4: 21.06)
+	CHRF 43.84	ROUGE 46.52
+2026-12-10 23:44:37,844 - ------------------------------------------------------------
+2026-12-10 23:46:21,381 - [DEV] partition [Translation] results:
+	New Best Translation Beam Size: 5 and Alpha: 3
+	BLEU-4 21.06	(BLEU-1: 46.14,	BLEU-2: 33.22,	BLEU-3: 25.80,	BLEU-4: 21.06)
+	CHRF 43.97	ROUGE 46.66
+2026-12-10 23:46:21,381 - ------------------------------------------------------------
+2026-12-10 23:46:30,174 - [DEV] partition [Translation] results:
+	New Best Translation Beam Size: 5 and Alpha: 4
+	BLEU-4 21.08	(BLEU-1: 46.14,	BLEU-2: 33.22,	BLEU-3: 25.81,	BLEU-4: 21.08)
+	CHRF 43.96	ROUGE 46.61
+2026-12-10 23:46:30,174 - ------------------------------------------------------------
+2026-12-10 23:47:24,061 - [DEV] partition [Translation] results:
+	New Best Translation Beam Size: 6 and Alpha: 3
+	BLEU-4 21.10	(BLEU-1: 46.23,	BLEU-2: 33.33,	BLEU-3: 25.86,	BLEU-4: 21.10)
+	CHRF 43.91	ROUGE 46.69
+2026-12-10 23:47:24,061 - ------------------------------------------------------------
+2026-12-10 23:47:33,135 - [DEV] partition [Translation] results:
+	New Best Translation Beam Size: 6 and Alpha: 4
+	BLEU-4 21.12	(BLEU-1: 46.23,	BLEU-2: 33.33,	BLEU-3: 25.87,	BLEU-4: 21.12)
+	CHRF 43.90	ROUGE 46.65
+2026-12-10 23:47:33,135 - ------------------------------------------------------------
+2026-12-10 23:52:11,276 - ************************************************************
+2026-12-10 23:52:11,276 - [DEV] partition [Recognition & Translation] results:
+	Best CTC Decode Beam Size: 10
+	Best Translation Beam Size: 6 and Alpha: 4
+	WER 40.65	(DEL: 32.32,	INS: 1.76,	SUB: 6.57)
+	BLEU-4 21.12	(BLEU-1: 46.23,	BLEU-2: 33.33,	BLEU-3: 25.87,	BLEU-4: 21.12)
+	CHRF 43.90	ROUGE 46.65
+2026-12-10 23:52:11,276 - ************************************************************
+2026-12-10 23:53:25,295 - [TEST] partition [Recognition & Translation] results:
+	Best CTC Decode Beam Size: 10
+	Best Translation Beam Size: 6 and Alpha: 4
+	WER 39.47	(DEL: 30.41,	INS: 1.29,	SUB: 7.77)
+	BLEU-4 20.30	(BLEU-1: 45.29,	BLEU-2: 32.50,	BLEU-3: 24.97,	BLEU-4: 20.30)
+	CHRF 43.60	ROUGE 45.56
+2026-12-10 23:53:25,295 - ************************************************************

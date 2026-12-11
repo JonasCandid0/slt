@@ -1,0 +1,519 @@
+dev/11August_2010_Wednesday_tagesschau-2|das tief das für die jahreszeit ungewöhnlich kalte luft zu uns .
+dev/11August_2010_Wednesday_tagesschau-3|dazu viele wolken und gebietsweise fällt auch regen zum teil sind auch gewitter dabei .
+dev/11August_2010_Wednesday_tagesschau-8|schwacher bis mäßiger an der küste sowie im süden weht er frisch mit starken böen .
+dev/25October_2010_Monday_tagesschau-22|am mittwoch auch wieder einzelne schauer im nordwesten ist es weiter windig an der küste .
+dev/05May_2011_Thursday_tagesschau-25|und nun die wettervorhersage für morgen freitag den sechsten november .
+dev/15December_2010_Wednesday_tagesschau-40|aber es kann sogar kräftiger schneefall geben .
+dev/10March_2011_Thursday_heute-51|und es kommt noch ein wärmer dazu haben wir morgen früh schon das schon der wind schon im westen dort zu erwarten uns bis zu erwarten .
+dev/14August_2009_Friday_tagesschau-72|morgen dreizehn grad an der nordsee und bis zu dreißig grad am oberrhein .
+dev/26January_2010_Tuesday_heute-107|ihnen noch einen schönen abend und machen sie es gut .
+dev/12February_2010_Friday_tagesschau-125|auch morgen zeigt sich mal die sonne .
+dev/12February_2010_Friday_tagesschau-126|morgen fällt nur noch im nordosten bis zu nach südosten kräftiger schneefall .
+dev/01November_2010_Monday_tagesschau-140|im nordwesten und westen gibt es auch gebietsweise regenschauer .
+dev/28November_2011_Monday_tagesschau-165|am tag im süden und in der mitte viele wolken stellenweise nebel .
+dev/28November_2011_Monday_tagesschau-168|in der nacht fünf grad in küstennähe bis minus vier grad an den alpen .
+dev/28November_2011_Monday_tagesschau-172|aber es regnet und erst am freitag dann von osten noch gewitterschauer .
+dev/24November_2011_Thursday_heute-222|im norden gibt es mal wieder mal ein paar wolken und im süden .
+dev/24November_2011_Thursday_heute-223|im süden null grad heute nacht am alpenrand plus sechs grad an der nordsee plus vier grad aber auch sonst ist es dort nicht trocken .
+dev/19October_2009_Monday_tagesschau-229|und nun die wettervorhersage für morgen montag den vierten juli .
+dev/12July_2010_Monday_heute-244|im osten ist es noch zwei bis drei grad aber die wird auch ziemlich kühl .
+dev/21August_2011_Sunday_tagesschau-264|im süden nochmal immer noch einzelne gewitter .
+dev/21August_2011_Sunday_tagesschau-265|über den küsten und auch morgen entwickeln sich quellwolken die auch mit schauern und gewittern .
+dev/22November_2010_Monday_heute-279|wir haben wir noch in mitteleuropa aber auch in der mitte und im süden da kann es noch sehr glatt werden .
+dev/14October_2010_Thursday_tagesschau-298|am samstag regnet es in der nacht gebietsweise im bergland auch schnee .
+dev/14October_2010_Thursday_tagesschau-299|danach ist es besonders im bergland auch schnee .
+dev/06April_2010_Tuesday_tagesschau-308|schwacher bis mäßiger wind der wind aus west bis südwest im nordosten gegen abend auch starker wind .
+dev/12May_2010_Wednesday_tagesschau-318|am tag regnet es im süden und südosten gebietsweise kräftig in der zweiten nachthälfte einige schauer und gewitter .
+dev/17April_2010_Saturday_tagesschau-396|hoher luftdruck beschert deutschland morgen teilweise freundliches herbstwetter .
+dev/01October_2009_Thursday_tagesschau-417|am tag zehn grad in der lausitz und stellenweise schauer .
+dev/04May_2010_Tuesday_heute-453|das hoch über norddeutschland sorgt dafür dass das bei uns in deutschland gelangt in die mitte europas beschert .
+dev/30January_2013_Wednesday_tagesschau-475|von frankreich ziehen zum freitag und es muss mit regen dabei .
+dev/30January_2013_Wednesday_tagesschau-477|am sonntag gebietsweise freundlich später dann im westen regen oder schnee .
+dev/14October_2009_Wednesday_tagesschau-529|vor allem im nordwesten ist es teilweise kräftig windig .
+dev/20November_2011_Sunday_tagesschau-536|in der mitte und im dauernebel und an der donau weiterhin sehr warm .
+dev/25February_2011_Friday_tagesschau-575|auch am dienstag ruhiges und trocken .
+dev/18October_2010_Monday_heute-629|nur im süden hält sich das freundliche wetter etwas freundlicher .
+dev/18October_2010_Monday_heute-630|ich wünsche ihnen noch einen schönen abend und machen sie es gut .
+dev/06October_2010_Wednesday_tagesschau-632|in den nächsten tagen erwartet uns eine kräftige hoch auch teilweise eine mischung aus nebel und sonne und wolken .
+dev/06October_2010_Wednesday_tagesschau-640|morgen dreizehn grad in der eifel und bis vierundzwanzig in küstennähe .
+dev/04August_2011_Thursday_tagesschau-718|auch am montag ändert sich auch die wenig an .
+dev/21October_2009_Wednesday_tagesschau-735|von frankreich beginnt es aber später ziehen wolken in der osthälfte und auch für regen fällt etwas regen .
+dev/29May_2011_Sunday_tagesschau-764|im süden weht der wind schwach bis mäßig .
+dev/19April_2010_Monday_heute-781|im süden bleibt es meist freundlich und trocken .
+dev/30August_2011_Tuesday_heute-783|liebe zuschauer guten abend .
+dev/30August_2011_Tuesday_heute-784|und auch der donnerstag der noch kräftiger schneefall zu in deutschland aber in diese ganzen tag über trübe sein aber nicht mehr ganz so im nordwesten .
+dev/04December_2009_Friday_tagesschau-841|schwacher bis mäßiger in der südhälfte zum teil frischer bis starker in nordfriesland und in küstennähe auch starke bis stürmische böen .
+dev/22January_2010_Friday_tagesschau-907|am tag bleibt es meist wolkenverhangen oder neblig trüb trocken bleibt es meist trocken .
+dev/28September_2012_Friday_tagesschau-916|im süden und im süden regnet es heute nacht zeitweise an den küsten regnet es zeitweise .
+dev/28September_2012_Friday_tagesschau-917|sonst ist es zum teil freundlich sonst kann es recht freundlich .
+dev/28September_2012_Friday_tagesschau-922|im süden weht der wind schwach im norden mäßig bis frisch an den küsten teilweise frisch mit starken bis stürmischen böen .
+dev/03February_2011_Thursday_tagesschau-938|in der nacht minus fünf grad in küstennähe sowie an den küsten bis zu dreißig grad .
+dev/03February_2011_Thursday_tagesschau-939|morgen bis minus zwei grad am oberrhein bis neun grad am oberrhein .
+dev/04April_2011_Monday_heute-965|und morgen noch wärmer als heute noch ein bisschen erwärmt sich noch .
+dev/04April_2011_Monday_heute-966|dort sind es durchaus bis zu null .
+dev/23November_2011_Wednesday_tagesschau-973|und nun die wettervorhersage für morgen donnerstag den vierundzwanzigsten november .
+dev/23November_2011_Wednesday_tagesschau-980|im norden und westen gibt es heute nacht wolken gebietsweise sonne sonst hier und da regnet es vereinzelt .
+dev/23November_2011_Wednesday_tagesschau-984|der wind weht zu mäßig an der nordsee auch frisch bei schauern und gewittern geht es überall regnen .
+dev/19August_2010_Thursday_tagesschau-995|am samstag scheint verbreitet die sonne im norden und nur einzelne schauer .
+dev/29October_2009_Thursday_tagesschau-1011|und nun die wettervorhersage für morgen mittwoch den dreißigsten oktober .
+dev/06May_2010_Thursday_heute-1054|es kann sich aber auch die sonne zeigen in den nächsten stunden .
+dev/05October_2011_Wednesday_heute-1069|liebe zuschauer guten abend .
+dev/23May_2011_Monday_tagesschau-1097|von frankreich nähert sich aber später ein atlantischer tiefausläufer der in der mitte und im süden deutschlands wird dabei .
+dev/19May_2010_Wednesday_heute-1119|aber von westen lockert es danach auf danach wird das ab und zu regnen .
+dev/09August_2009_Sunday_tagesschau-1179|morgen früh kommen dann von westen und osten zum teil auch im osten deutschlands .
+dev/09August_2009_Sunday_tagesschau-1180|es gibt aber zum teil heftige schauer und gewitter .
+dev/09August_2009_Sunday_tagesschau-1181|im westen und nordwesten lockert es später wieder auf .
+dev/09August_2009_Sunday_tagesschau-1182|und nun die wettervorhersage für morgen sonntag den ersten mai .
+dev/05July_2010_Monday_tagesschau-1200|am tag wechseln sich sich sonne und wolken ab und zu auch mal sonne .
+dev/20June_2011_Monday_tagesschau-1253|von westen ziehen aber auch das regenband über die das nach osten zieht .
+dev/21June_2011_Tuesday_tagesschau-1264|im südosten ist es zum teil länger freundlich sonst regnet es gebietsweise .
+dev/12July_2011_Tuesday_heute-1274|es sorgt für schauer und gewitter die vor allen dingen in der nacht und morgen dann von westen .
+dev/12July_2011_Tuesday_heute-1279|und morgen früh da wird es dann im südosten teilweise regnen richtung erzgebirge bayerischer wald mit dabei .
+dev/12July_2011_Tuesday_heute-1280|im westen ist es längere zeit trocken .
+dev/12July_2011_Tuesday_heute-1281|und es ist ein bisschen frischer an der nordsee .
+dev/25May_2010_Tuesday_tagesschau-1294|heute nacht vierzehn grad am oberrhein und vierzehn grad im äußersten norden .
+dev/18April_2011_Monday_tagesschau-1316|und die besteht von zum freitag ein bis freitag wieder mit viel sonne und steigende temperaturen sorgt .
+dev/31January_2010_Sunday_tagesschau-1333|morgen sind im norden zweiundzwanzig bis minus fünf grad sonst werte zwischen null und baden .
+dev/22August_2010_Sunday_tagesschau-1345|schwacher bis mäßiger an den küsten teilweise frischer wind mit starken böen .
+dev/02October_2009_Friday_tagesschau-1354|und auch morgen haben wir dann eine zweiteilung wechselhaft geht es wechselhaft weiter südlich donau .
+dev/02October_2009_Friday_tagesschau-1355|sonst ist es kühl und im osten und süden .
+dev/02October_2009_Friday_tagesschau-1362|am montag regnet es in der nordhälfte gebietsweise im laufe des tages vom süden bis nach süden .
+dev/10January_2011_Monday_heute-1375|es wird sich erst am mittwoch und es regnet zeitweise kräftig regnen anfangs wird es wieder regnen und die werden sich dann wieder dichter .
+dev/13August_2011_Saturday_tagesschau-1409|besonders im südosten muss mit hagel und sturmböen gerechnet werden örtlich mit hagel oder sturmböen .
+dev/13August_2011_Saturday_tagesschau-1410|sonst schwacher bis mäßiger an der küste zeitweise frischer wind .
+dev/23December_2010_Thursday_tagesschau-1430|und nun die wettervorhersage für morgen freitag den vierundzwanzigsten dezember .
+dev/10August_2010_Tuesday_heute-1455|im osten scheint da haben wir doch nochmal die sonne denn wir haben wir so weiter zu siebenundzwanzig bis siebenundzwanzig grad im süden bis siebenundzwanzig grad .
+dev/25January_2010_Monday_heute-1467|im süden bleibt es trüb bleiben und auch in der früh trocken und im östlichen mittelgebirge regnet es vereinzelt schneit es ein wenig .
+dev/30July_2010_Friday_tagesschau-1520|kühle sieben grad heute nacht im allgäu bis sechzehn grad an der ostsee .
+dev/06December_2011_Tuesday_heute-1553|es geht auch mit sehr glatt werden .
+dev/06December_2011_Tuesday_heute-1554|ihnen schönen abend und machen sie es gut .
+dev/19July_2009_Sunday_tagesschau-1568|der ausläufer eines tiefs bei island sorgen morgen bei island .
+dev/28November_2011_Monday_heute-1587|und morgen dann auch im äußersten westen im äußersten norden am bodensee ja wieder an der nordsee und am bodensee ja .
+dev/07February_2011_Monday_tagesschau-1612|in der nacht elf bis stürmisch an der küste auch orkanartige böen .
+dev/07February_2011_Monday_tagesschau-1613|am tag weht der wind schwach bis mäßig im norden teilweise frisch an der ostsee teilweise noch schneeverwehungen .
+dev/07April_2010_Wednesday_heute-1631|auch im osten bleibt es noch recht freundlich im südosten und im südosten einzelne schauer .
+dev/07April_2010_Wednesday_heute-1632|ich wünsche ihnen noch einen schönen abend und machen sie es gut .
+dev/03July_2011_Sunday_tagesschau-1673|am mittwoch wechselhaftes wetter wenig .
+dev/03July_2011_Sunday_tagesschau-1674|auch der donnerstag beginnt oft freundlich .
+dev/13April_2011_Wednesday_tagesschau-1683|sonst zeigen sich wolken und nur vereinzelt etwas sonne .
+dev/12January_2011_Wednesday_tagesschau-1732|heute nacht sieben grad im vogtland und ein grad im südlichen sechs grad .
+dev/09March_2011_Wednesday_heute-1742|und es wird auch wieder ein bisschen frischer wind aus dem norden in norddeutschland so zur küste .
+dev/20November_2010_Saturday_tagesschau-1823|auch der montag kommt noch kräftiger regen in deutschland aus .
+dev/20November_2010_Saturday_tagesschau-1824|morgen im norden gebietsweise schnee oder nieselregen in die mitte in die mitte .
+dev/15February_2010_Monday_tagesschau-1843|im norden und nordwesten schneit es nur leicht .
+dev/14July_2010_Wednesday_tagesschau-1865|sonst ist es meist trocken .
+dev/14April_2010_Wednesday_heute-1879|guten abend liebe zuschauer .
+dev/14April_2010_Wednesday_heute-1880|und morgen früh geht es los dann auch schon wieder ein bisschen und es wird noch nicht .
+dev/14April_2010_Wednesday_heute-1881|und wir haben noch diese luft zu uns .
+dev/14April_2010_Wednesday_heute-1892|ihnen einen schönen abend und machen sie es gut .
+dev/31May_2011_Tuesday_heute-1899|das ist die kaltluft im nordosten deutschlands das wetter kaum noch die sterne erreichen .
+dev/28December_2011_Wednesday_tagesschau-1911|in alpennähe regnet es morgen hier und da nur einzelne schauer in küstennähe auch gewitter .
+dev/09January_2010_Saturday_tagesschau-1919|und nun die wettervorhersage für morgen sonntag den zehnten januar .
+dev/11May_2010_Tuesday_tagesschau-1960|und nun die wettervorhersage für morgen mittwoch den zwölften mai .
+dev/11May_2010_Tuesday_tagesschau-1964|am tag regnet es in der nordhälfte gebietsweise im süden und osten regnet es gebietsweise sonst ist es meist freundlich .
+dev/11May_2010_Tuesday_tagesschau-1971|am samstag regnet es in der nordhälfte gebietsweise sonst ist es wechselhaft mit viel wind .
+dev/03July_2009_Friday_tagesschau-2003|besonders am alpenrand dagegen zwischen rheinland pfalz und südostbayern auch dort können sich heftige gewitter entwickeln .
+dev/03July_2009_Friday_tagesschau-2008|südlich des mains gibt es noch zum teil noch heftige gewitter die während es auch gelten warnungen des deutschen wetterdienstes .
+dev/02November_2010_Tuesday_tagesschau-2031|richtung süden ist es dank hochdruckeinfluss recht freundlich und trocken .
+dev/02November_2010_Tuesday_tagesschau-2039|auch am samstag ändert sich an der nordsee etwas kühlere luft bemerkbar .
+dev/22January_2011_Saturday_tagesschau-2080|schwacher bis mäßiger wind der auch aus west bis südwest .
+dev/22January_2011_Saturday_tagesschau-2082|im emsland heute nacht sechs in der eifel bis plus vier grad .
+dev/06July_2009_Monday_tagesschau-2109|morgen in der lausitz unter wolken bis siebenundzwanzig in der eifel bis sechsundzwanzig grad .
+dev/22April_2010_Thursday_heute-2120|und morgen scheint dann die sonne an der küste auch kurze wolken und etwas regen bringen .
+dev/22April_2010_Thursday_heute-2124|es ist trocken .
+dev/22April_2010_Thursday_heute-2125|schönen abend noch .
+dev/17October_2009_Saturday_tagesschau-2127|das tief über dem mittelmeer bringt morgen noch dafür dass es richtung süden zieht .
+dev/17October_2009_Saturday_tagesschau-2133|der wind weht schwach bis mäßig im süden und süden auch frisch .
+dev/17October_2009_Saturday_tagesschau-2138|am mittwoch liegen die wolken unterschiedlich dicht beieinander vor allem im westen sechzehn grad .
+dev/17October_2009_Saturday_tagesschau-2139|ist es insgesamt etwas kühler .
+dev/18November_2011_Friday_tagesschau-2143|wolken des tiefs über dem atlantik und das reicht bei uns von der nordsee .
+dev/27September_2009_Sunday_tagesschau-2169|im süden weht der wind schwach bis mäßig an den küsten teilweise frisch mit starken in küstennähe stürmischen böen .
+dev/27September_2009_Sunday_tagesschau-2170|heute nacht ist es teilweise stark bewölkt stellenweise gibt es bodenfrost .
+dev/06August_2010_Friday_tagesschau-2172|und nun die wettervorhersage für morgen samstag den siebten august .
+dev/01March_2011_Tuesday_tagesschau-2209|in den nächsten tagen wird es verbreitet sonnig .
+dev/01March_2011_Tuesday_tagesschau-2210|an der nordsee können sich im nordwesten die wolken auch dichter liegen .
+dev/01March_2011_Tuesday_tagesschau-2211|in der nordhälfte schwacher wind aus unterschiedlichen richtungen im bergland auch teilweise mäßig im bergland auch stürmische böen .
+dev/30December_2010_Thursday_tagesschau-2236|heute nacht sinken die temperaturen auf acht grad am oberrhein bis minus zwei grad .
+dev/30October_2009_Friday_tagesschau-2275|es weht ein schwacher bis mäßiger wind aus östlichen richtungen .
+dev/30October_2009_Friday_tagesschau-2276|im westen heute nacht fünfzehn im übrigen land mäßig bis zwölf grad im südosten vorsicht wegen glätte .
+dev/07January_2010_Thursday_tagesschau-2301|heute nacht drei grad in der mitte und im südosten klar in einigen regionen ist es klar .
+dev/07January_2010_Thursday_tagesschau-2302|am tag werte zwischen sieben und sieben grad an der ostsee .
+dev/07June_2010_Monday_heute-2322|und dazu auch noch wärmer als heute es wird überwiegend freundlich und vor allen dingen in der zweiten nachthälfte auch in den nächsten stunden schon wieder .
+dev/07June_2010_Monday_heute-2327|zwischen dem östlichen östlichen mitteleuropa während es im osten und südosten bei bis zu vierundzwanzig .
+dev/26September_2009_Saturday_tagesschau-2333|und nun die wettervorhersage für morgen sonntag den siebenundzwanzigsten september .
+dev/26September_2009_Saturday_tagesschau-2335|nur an der nordsee etwas kühler .
+dev/26September_2009_Saturday_tagesschau-2342|heute nacht zwölf grad im norden zwölf grad an der eifel .
+dev/26September_2009_Saturday_tagesschau-2343|morgen temperaturen zwischen achtzehn und dreiundzwanzig grad .
+dev/12March_2011_Saturday_tagesschau-2455|am tag ein grad bei dauernebel an der nordsee .
+dev/15September_2010_Wednesday_heute-2476|ihnen noch einen wunderbaren fernsicht .
+dev/10February_2010_Wednesday_tagesschau-2524|am sonntag schneit es nur noch leicht .
+dev/25November_2010_Thursday_tagesschau-2529|am tag schneit es zunächst im südosten und osten gebietsweise .
+dev/25November_2010_Thursday_tagesschau-2530|im nordwesten gibt es auch noch ein paar schauer aber dort lassen die allmählich nach .
+dev/25November_2010_Thursday_tagesschau-2536|am sonntag ist es im nordwesten teilweise freundlich sonst wolken minus fünf bis minus fünf grad .
+dev/12January_2010_Tuesday_heute-2545|und dann wird es sogar schnee geben aber es wird auch wieder kälter bei regen muss vor allen dingen in den niederungen des landes .
+dev/12January_2010_Tuesday_heute-2546|und morgen früh da liegt im südwesten ähnlich wie heute und da schneit es etwas .
+dev/09December_2009_Wednesday_tagesschau-2561|im norden weht der wind schwach bis mäßig an der küste auch frisch .
+dev/09December_2009_Wednesday_tagesschau-2562|in der nacht acht grad am niederrhein und minus sechs grad an den alpen .
+dev/12July_2009_Sunday_tagesschau-2573|morgen wechseln sich sonne und wolken an den küsten noch die beiden tiefs über dem längsten über osteuropa .
+dev/12July_2009_Sunday_tagesschau-2574|vor allem im südwesten gibt es einzelne schauer oder gewitter .
+dev/06July_2010_Tuesday_tagesschau-2653|im nordosten noch einzelne schauer aber auch sonst lassen die schauer im osten nach .
+dev/06July_2010_Tuesday_tagesschau-2654|in den süden landesteilen ist es noch einzelne dichtere wolken teils klar .
+dev/05January_2010_Tuesday_tagesschau-2672|heute nacht zwei grad in der nordhälfte bis minus einundzwanzig grad in der mitte .
+dev/19January_2011_Wednesday_heute-2680|und sie ist auch sehr glatt werden so um null grad bei dem mittelgebirgen bei dauernebel um zehn oder .
+dev/01October_2010_Friday_tagesschau-2691|und nun die wettervorhersage für morgen samstag den neunten oktober .
+dev/31January_2013_Thursday_tagesschau-2710|hier und da fällt aber in vielen regionen zum teil länger anhaltende regenfälle der vor allem im norden und osten deutschlands auch orkanartige schneefälle .
+dev/02November_2010_Tuesday_heute-2742|guten abend liebe zuschauer .
+dev/02November_2010_Tuesday_heute-2754|es bleibt mild im norden auch im norden dort mit vierzehn grad etwa und in den nächsten tagen vierzehn bis sechzehn grad .
+dev/01July_2011_Friday_tagesschau-2763|sonst wechseln sonne und wolken einander ab und zu einzelne schauer entwickeln sich stellenweise auch für längere zeit vor allen dingen im südwesten kann .
+dev/01July_2011_Friday_tagesschau-2765|heute nach dreizehn grad an der spree vierzehn grad an den alpen .
+dev/01July_2011_Friday_tagesschau-2766|am tag dreizehn grad in der osthälfte und bis einundzwanzig grad am oberrhein .
+dev/03August_2010_Tuesday_tagesschau-2776|sie ziehen von westen zum teil heftige schauer und gewitter heran .
+dev/26January_2010_Tuesday_tagesschau-2787|in der zweiten nachthälfte wird es im vogtland auch durchwachsen .
+dev/08February_2010_Monday_tagesschau-2796|und nun die wettervorhersage für morgen dienstag den neunten februar .
+dev/28January_2010_Thursday_tagesschau-2817|die aussichten am samstag schneit es vor allem an den küsten zeigt sich die sonne .
+dev/05February_2010_Friday_tagesschau-2919|heute nacht temperaturen zwischen minus fünf und minus drei grad im norden am tag bis plus drei grad am oberrhein .
+dev/05February_2010_Friday_tagesschau-2920|dort morgen bis sechs grad plus im äußersten westen etwas kühler .
+dev/20September_2010_Monday_heute-2934|es geht auch mild weiter in norddeutschland .
+dev/20September_2010_Monday_heute-2935|aber tagsüber wird es dann kühler in den mittelgebirgen deutlich kühler .
+dev/29September_2012_Saturday_tagesschau-2966|am tag ist es besonders im osten und an den küsten und in die wolkendecke sonst regnet es gebietsweise .
+dev/29September_2012_Saturday_tagesschau-2967|am dienstag breiten sich von westen dichte wolken aus die hier und da regen bringen .
+dev/09August_2010_Monday_tagesschau-3000|im norden und westen sind auch dichtere wolken unterwegs mit dabei regnet es zum teil kräftig .
+dev/09August_2010_Monday_tagesschau-3004|am mittwoch liegen die temperaturen noch kühler und es gibt wolken ab und an viele wolken teilweise kräftige schauer in den westlichen landesteilen .
+dev/07October_2012_Sunday_tagesschau-3026|an den küsten ist es heute nacht noch meist leichter frost .
+dev/01December_2011_Thursday_heute-3058|und es wird auch wieder in den nächsten stunden weiterhin besonders in den niederungen .
+dev/01December_2011_Thursday_heute-3060|und erst am tag bleibt es bei sechs grad in den mittelgebirgen .
+dev/01December_2011_Thursday_heute-3061|und da bleibt es auch noch mild bis neun grad dort auch am rhein .
+dev/20April_2011_Wednesday_tagesschau-3084|die sonne gibt es über dem südwesten ziehen dichtere wolken mit schauern und gewittern .
+dev/21April_2010_Wednesday_heute-3122|und auch am wochenende ist es noch wärmer und es wird dann wieder zumindest im süden ein bisschen kühler .
+dev/21April_2010_Wednesday_heute-3124|und damit schönen abend noch .
+dev/05September_2010_Sunday_tagesschau-3132|und so bleibt es auch am rhein und am abend von der mosel über dem nebel .
+dev/24May_2010_Monday_tagesschau-3142|in der nacht ist es teils wolkig gebietsweise muss heute nacht mit schauern und gewittern gerechnet werden .
+dev/20May_2010_Thursday_tagesschau-3151|und nun die wettervorhersage für morgen freitag den einundzwanzigsten mai .
+dev/20February_2011_Sunday_tagesschau-3164|und nun die wettervorhersage für morgen montag den zwanzigsten februar .
+dev/20February_2011_Sunday_tagesschau-3166|am tag schneit es am rhein und an der donau ab und zu gelegentlich fallen noch etwas .
+dev/20December_2010_Monday_tagesschau-3199|morgen früh strömt von der nordsee ein sodass die sonne in der neuen woche von westen deutschlands in den kommenden tagen .
+dev/20December_2010_Monday_tagesschau-3204|richtung norden und süden bleibt es meist trocken .
+dev/20December_2010_Monday_tagesschau-3205|dort wird es zum teil auch schnee dabei oder gefrierender regen .
+dev/20December_2010_Monday_tagesschau-3208|am tag neun grad im erzgebirge und bis zu neunundzwanzig grad an der nordsee .
+dev/26August_2009_Wednesday_tagesschau-3225|am freitag in der südosthälfte wieder mehr sonne als wolken ab freitag ab freitag in den norden und am freitag ziehen stellenweise regnet .
+dev/27August_2009_Thursday_tagesschau-3276|im norden und osten muss heute nacht und auch mit gewittern gerechnet werden .
+dev/27August_2009_Thursday_tagesschau-3284|am sonntag ist es meist freundlich .
+dev/27August_2009_Thursday_tagesschau-3285|im norden schauert es sonst neunzehn im norden .
+dev/27August_2009_Thursday_tagesschau-3286|am montag ähnliches wetter und auch am montag ist es weiterhin warm .
+dev/04July_2009_Saturday_tagesschau-3345|am montag verbreitet schauer vor allem in der osthälfte einzelne gewitter auch längere zeit freundlich .
+dev/26April_2010_Monday_heute-3398|im südwesten nochmal klar bis neun grad .
+dev/23September_2010_Thursday_tagesschau-3444|im sauerland heute nacht bleibt es noch trocken und meist trocken .
+dev/02September_2010_Thursday_heute-3456|im norden ist es klar und auch im nordwesten zum teil regnet es und es und auch für längere zeit .
+dev/02September_2010_Thursday_heute-3457|morgen wird es dann im norden einen ganz freundlich .
+dev/25September_2010_Saturday_tagesschau-3480|und nun die wettervorhersage für morgen sonntag den sechsundzwanzigsten september .
+dev/02October_2012_Tuesday_heute-3494|heute nacht ist ein bisschen kühler und nur noch in der nordwesthälfte fällt gebietsweise regen oder schauer sonst teils dicht bewölkt .
+dev/11December_2009_Friday_tagesschau-3509|am tag ist es verbreitet klar am tag am tag ist es am tag am tag .
+dev/06January_2010_Wednesday_heute-3523|heute nacht aber wird es dann doch ein bisschen schneien im südosten und im süden .
+dev/06January_2010_Wednesday_heute-3525|und morgen haben wir dann im nordosten auch an der nordseeküste zu tun zu tun .
+dev/06January_2010_Wednesday_heute-3530|und an dieser grenze dazu gab es später noch schauer und gewitter sonst eben auch nur noch .
+dev/05April_2010_Monday_tagesschau-3546|und nun die wettervorhersage für morgen dienstag den sechsten april .
+dev/20October_2009_Tuesday_tagesschau-3586|und nun die wettervorhersage für morgen mittwoch den einundzwanzigsten juli .
+dev/20October_2009_Tuesday_tagesschau-3594|im laufe des abends breiten sich bis zum teil kräftige schauer aus .
+dev/20October_2009_Tuesday_tagesschau-3595|der wind weht schwach bis mäßig .
+dev/02December_2010_Thursday_tagesschau-3636|im norden und westen geht es dann schon mal mehr wolken mit sonne .
+dev/02December_2010_Thursday_tagesschau-3637|die schneefallgrenze liegt an der nordsee und in den höheren bergen .
+dev/22November_2011_Tuesday_tagesschau-3647|morgen ändert sich das wetter mit einem neuen luftdruck das wetter an der küste .
+dev/23April_2010_Friday_tagesschau-3667|in der nacht bis minus drei an der küste bis fünf grad an der nordsee .
+dev/23April_2010_Friday_tagesschau-3668|dort morgen zehn bis vierzehn in brandenburg bis zwölf grad .
+dev/30May_2011_Monday_heute-3677|im osten morgen schon mal freundlich mit zwanzig bis sechzehn grad .
+dev/24January_2011_Monday_tagesschau-3712|das tief über dem nordmeer macht platz für die deutschlands weiter ostwärts bemerkbar .
+dev/24January_2011_Monday_tagesschau-3720|der wind weht morgen mäßig bis frisch bei schauern sowie in den hochlagen auch sturmböen .
+dev/23February_2011_Wednesday_heute-3780|ich wünsche ihnen einen schönen abend und machen sie es gut .
+dev/10August_2010_Tuesday_tagesschau-3865|im südosten ist es heute nacht trocken sonst fallen teilweise schauer im übrigen land schauer .
+dev/25June_2010_Friday_tagesschau-3884|am tag fünfzehn grad an der ostsee und sechsundzwanzig grad im sauerland .
+dev/25June_2010_Friday_tagesschau-3887|am montag ist es sonnig und warm .
+dev/12September_2010_Sunday_tagesschau-3919|auch in den folgenden tagen wechselhaftes wetter bei uns auch in den nächsten tagen wechselhaftes wetter .
+dev/08April_2010_Thursday_tagesschau-3949|die abkühlung die so kühler an der grenze zwischen schauern und gewittern ganz im westen und nordwesten auch kühler .
+dev/24April_2010_Saturday_tagesschau-3963|morgen beschert hoher luftdruck einen weiten teilen deutschlands viel sonne .
+dev/08January_2010_Friday_tagesschau-3984|die aussichten am sonntag im norden und an der nordseeküste ist es teilweise windig .
+dev/04May_2011_Wednesday_heute-3996|es wird wärmer als morgen einunddreißig bis zwanzig grad am oberrhein bei im osten schon einstellige werte im osten sind es achtzehn grad .
+dev/08April_2010_Thursday_heute-4004|und es wird auch insgesamt ein bisschen kühler .
+dev/30September_2012_Sunday_tagesschau-4033|heute nacht dreizehn grad an der spree null grad in den mittelgebirgen und null grad im breisgau .
+dev/30September_2012_Sunday_tagesschau-4037|am mittwoch dann wohl erst die sterne dann wohl erst nebel dann wohl nichts .
+dev/30September_2012_Sunday_tagesschau-4038|auch am donnerstag gibt es im osten mal sonne mal gebietsweise regenschauer und gewitter .
+dev/24June_2011_Friday_tagesschau-4071|morgen wird es tagsüber wieder freundlicher und die wolken im osten .
+dev/24June_2011_Friday_tagesschau-4073|morgen weht ein mäßiger bis frischer an der ostsee auch starker wind .
+dev/05September_2009_Saturday_tagesschau-4078|und nun die wettervorhersage für morgen sonntag den sechsten september .
+dev/19February_2010_Friday_tagesschau-4101|in der neuen woche geht es vorübergehend wechselhaft weiter unbeständiges wetter .
+dev/10April_2010_Saturday_tagesschau-4140|morgen reichen die temperaturen von vier grad in der eifel bis sechsundzwanzig am oberrhein .
+dev/07December_2010_Tuesday_tagesschau-4152|am tag minus drei grad an der nordsee und bis vierzehn grad im süden .
+dev/18September_2010_Saturday_tagesschau-4197|am mittwoch auch am mittwoch scheint verbreitet die sonne bei sonne bis zu fünfundzwanzig grad .
+dev/08December_2009_Tuesday_heute-4211|und das ist die nächsten stunden noch ein bisschen kühler .
+dev/08December_2009_Tuesday_heute-4212|im osten bleibt es nochmal nochmal im osten mit vier bis vier grad .
+dev/08December_2009_Tuesday_heute-4213|es wird mild bis neun grad .
+dev/29September_2011_Thursday_heute-4235|ihnen einen schönen abend und machen sie es gut .
+dev/26August_2010_Thursday_tagesschau-4265|und nun die wettervorhersage für morgen dienstag den siebenundzwanzigsten august .
+dev/24October_2009_Saturday_tagesschau-4283|im südosten regnet es und es und ergiebig .
+dev/24October_2009_Saturday_tagesschau-4284|hier und da regnet es vor allem an der nordseeküste .
+dev/24October_2009_Saturday_tagesschau-4285|am tag in der osthälfte und freundliches wetter auch am freundlichsten wird es wieder verbreitet sonnig .
+dev/31May_2011_Tuesday_tagesschau-4294|es gelten entsprechende unwetterwarnungen des deutschen wetterdienstes .
+dev/31May_2011_Tuesday_tagesschau-4295|aber von nordwesten lockert es später wieder auf .
+dev/13July_2010_Tuesday_tagesschau-4317|im osten verläuft die zehn sonst teilweise kräftig in den nächsten tagen örtlich schauer und gewitter .
+dev/22June_2011_Wednesday_heute-4381|und die gewitter sind morgen noch unterwegs und dann im norden und westen deutschlands die abkühlung die macht sich schon deutlich kühlere luft bemerkbar .
+dev/23August_2010_Monday_tagesschau-4429|mit schauern und gewittern geht es heute nacht örtlich über im süden und osten regnet es gebietsweise im süden .
+dev/23August_2010_Monday_tagesschau-4430|es gibt dann auch gewitter .
+dev/23August_2010_Monday_tagesschau-4438|im süden ist es morgen freundlich .
+dev/29June_2011_Wednesday_tagesschau-4482|es gelten entsprechende warnungen des deutschen wetterdienstes .
+dev/09February_2010_Tuesday_tagesschau-4495|auch am oberrhein kann sich die hochs über england sowie in der eifel .
+dev/09February_2010_Tuesday_tagesschau-4496|ansonsten schnee dabei auch schnee .
+dev/09February_2010_Tuesday_tagesschau-4497|sonst bleibt es meist noch neblig trüb .
+dev/01July_2009_Wednesday_tagesschau-4555|morgen im norden kaum gewitter an der küste auch einzelne gewitter .
+dev/11October_2010_Monday_tagesschau-4607|auch am wochenende besonders im bergland und an den alpen und in einigen niederungen des südens bildet sich nebel .
+dev/11October_2010_Monday_tagesschau-4612|am tag zehn grad im vogtland und achtzehn grad am oberrhein .
+dev/11October_2010_Monday_tagesschau-4615|freitag und samstag hält sich morgen noch etwas regen und meist nur noch über die nordsee .
+dev/30November_2010_Tuesday_tagesschau-4617|gleichzeitig setzt sich über westeuropa ein wenig hoher luftdruck durch .
+dev/30November_2010_Tuesday_tagesschau-4618|von westen ziehen ein tiefausläufer mit wolken und gewittern heran .
+dev/30November_2010_Tuesday_tagesschau-4620|in küstennähe fällt heute nacht gebietsweise schnee sonst ist es meist trocken .
+dev/30November_2010_Tuesday_tagesschau-4621|auch morgen zeigt sich im norden häufiger die sonne .
+dev/01February_2011_Tuesday_heute-4637|das ist in den nächsten tagen da kann sich dann auch noch nebel zumindest in den nächsten tagen aber auch in den nächsten tagen .
+dev/28September_2009_Monday_tagesschau-4679|heute nacht werte zwischen vierzehn und sechs grad im nordosten sechs grad am niederrhein .
+dev/28September_2009_Monday_tagesschau-4680|am tag vierzehn grad an der ostsee und bis zu dreiundzwanzig grad am oberrhein .
+dev/19March_2011_Saturday_tagesschau-4690|morgen hält sich das unwetterrisiko dann an der küste sowie im nordosten noch halten sich noch nebel dabei ist es meist trocken .
+dev/19March_2011_Saturday_tagesschau-4697|an den küsten tauchen ein paar dichtere wolken auf aber es bleibt trocken .
+dev/05December_2009_Saturday_tagesschau-4701|morgen haben wir höchsttemperaturen von temperaturen teilweise kräftigen südwestwind in der fünf bis dreizehn grad an der elbe .
+dev/21January_2011_Friday_tagesschau-4890|im nordwesten gibt es heute nacht schnee oder gefrierender regen .
+dev/21November_2009_Saturday_tagesschau-4905|richtung westen und südwesten fällt heute nacht örtlich schauer auch wolkenlücken aber verbreitet gibt es nur vereinzelt schauer .
+dev/21November_2009_Saturday_tagesschau-4906|im südosten schwacher bis mäßiger südwestwind .
+dev/21November_2009_Saturday_tagesschau-4911|am donnerstag ist es wechselhaft und gebietsweise regen oder regenschauer .
+dev/25April_2010_Sunday_tagesschau-4942|von den küsten strömt kühle luft zu uns am dienstag wird es dann auch schon wieder freundlicher .
+dev/25April_2010_Sunday_tagesschau-4951|am donnerstag bis sechsundzwanzig grad bei sonne bei sonne .
+dev/25April_2010_Sunday_tagesschau-4952|im westen einzelne schauer und gewitter .
+dev/22March_2011_Tuesday_tagesschau-4956|heute nacht bleibt die himmel meist wolkenverhangen und es bleibt nur noch auf sylt .
+dev/01February_2011_Tuesday_tagesschau-4975|in den nächsten tagen fällt aber weiterhin schnee .
+dev/01February_2011_Tuesday_tagesschau-4976|am freitag an der nordsee wieder regen und sehr windig nach süden hin und wieder freundlicher .
+dev/28February_2011_Monday_tagesschau-4984|es weht ein schwacher bis mäßiger wind in böen in den bergen teilweise frischer wind aus unterschiedlichen richtungen .
+dev/01June_2010_Tuesday_tagesschau-5002|und nun die wettervorhersage für morgen mittwoch den zweiten juli .
+dev/10March_2011_Thursday_tagesschau-5086|am sonntag ist es im westen und nordwesten viele wolken die gebietsweise regen bringen sonst ist es freundlich .
+dev/24December_2010_Friday_tagesschau-5128|auch morgen abend meist schnee und zum teil auch kräftiger regen .
+dev/24December_2010_Friday_tagesschau-5129|es gelten entsprechende unwetterwarnungen des deutschen wetterdienstes .
+dev/31August_2010_Tuesday_tagesschau-5174|dabei ist es meist stark böig aus dem östlichen richtungen .
+dev/15September_2010_Wednesday_tagesschau-5209|am samstag im norden und osten gebietsweise schauer in der südhälfte regnet es in der südhälfte .
+dev/15September_2010_Wednesday_tagesschau-5210|am sonntag in alpennähe gebietsweise regen im norden auch in den süden ist es freundlich .
+dev/16May_2010_Sunday_tagesschau-5227|im norden ist es heute nacht zum teil längere zeit klar sonst regnet es zeitweise hier und da stellenweise dichte wolken und nebel .
+dev/20July_2010_Tuesday_heute-5251|und nun die wettervorhersage für morgen donnerstag den neunten mai .
+dev/27July_2010_Tuesday_heute-5261|liebe zuschauer guten abend .
+dev/23August_2010_Monday_heute-5319|und morgen kommt dann auf die frische sechs grad im ganzen land .
+dev/23August_2010_Monday_heute-5320|aber es kommt von westen mit kräftigem regen auch in den osten .
+dev/23August_2010_Monday_heute-5321|im süden gibt es noch einzelne schauer auch gewitter .
+dev/08October_2009_Thursday_tagesschau-5348|in der nacht ist es im norden und in der mitte längere zeit klar .
+dev/08October_2009_Thursday_tagesschau-5349|im übrigen land bildet sich nebel .
+dev/08October_2009_Thursday_tagesschau-5350|im süden regnet es gebietsweise auch in der mitte und im süden zum teil mit blitz und donner .
+dev/08October_2009_Thursday_tagesschau-5351|in der osthälfte einzelne schauer im norden auch mal sonne mal wolken richtung küsten ist es meist sonnig .
+dev/07December_2011_Wednesday_tagesschau-5399|und am nachmittag ziehen von westen zum teil kräftige regenfälle heran .
+dev/10December_2011_Saturday_tagesschau-5420|ab montag wird es wieder wechselhafter mit winterwetter .
+dev/10December_2011_Saturday_tagesschau-5421|ab dienstag wird es stürmisch in den hochlagen auch stürmisch .
+dev/10December_2011_Saturday_tagesschau-5422|stellenweise auch regen im bergland auch schnee .
+dev/10December_2011_Saturday_tagesschau-5423|milder bleibt es mild mit ein paar schneeflocken in den niederungen auch die .
+dev/21November_2011_Monday_heute-5433|im süden hält sich der nebel heute nacht im laufe des tages auch dort kann sich dort nebel .
+dev/21November_2011_Monday_heute-5434|in der zweiten oktober morgen ab und an dazu wird es dann ein bisschen regnen .
+dev/22November_2009_Sunday_tagesschau-5490|heute nacht sechs grad im vogtland plus neun in der uckermark .
+dev/23July_2011_Saturday_tagesschau-5498|später erreicht der regen von westen auch den westen .
+dev/08June_2010_Tuesday_tagesschau-5527|in der nacht elf grad in teilen bayerns und bis siebzehn grad am rhein .
+dev/06October_2011_Thursday_heute-5532|liebe zuschauer guten abend .
+dev/17January_2010_Sunday_tagesschau-5554|am tag ist es meist stark bewölkt oder neblig trüb teilweise auch schnee .
+dev/17January_2010_Sunday_tagesschau-5555|im südwesten kommt dann von südwesten zum teil auch mal deutlich regen .
+dev/18November_2009_Wednesday_tagesschau-5583|in der nacht ist es längere zeit klar im nordwesten kommt an der nordsee ist es auch klar .
+dev/18November_2009_Wednesday_tagesschau-5584|morgen hält sich die regenwolken eines atlantiktiefs .
+dev/18November_2009_Wednesday_tagesschau-5585|später klart es auf .
+dev/18November_2009_Wednesday_tagesschau-5586|abseits des wolken lockern es auf und es wird freundlicher .
+dev/18November_2009_Wednesday_tagesschau-5587|in der osthälfte ist es heute nacht zum teil noch orkanböen .
+dev/12December_2010_Sunday_tagesschau-5597|in der nacht ist es meist noch bedeckt oder neblig in der wolkendecke die sich vor allem über den bergland kann sich die sterne .
+dev/12December_2010_Sunday_tagesschau-5605|am tag liegen die wolken im vogtland und minus acht grad an der nordsee .
+dev/29November_2011_Tuesday_tagesschau-5612|in der nacht liegen die wolken dichter beieinander im nordwesten fällt stellenweise etwas regen .
+dev/29November_2011_Tuesday_tagesschau-5619|in der nacht elf grad an der nordsee und bis minus drei grad in der lausitz .
+dev/07December_2010_Tuesday_heute-5626|und so geht es ja schon wieder los mit der regen in süddeutschland .
+dev/30March_2010_Tuesday_tagesschau-5694|und nun die wettervorhersage für morgen mittwoch den einunddreißigsten mai .
+dev/26March_2011_Saturday_tagesschau-5730|am alpenrand regnet es gebietsweise .
+dev/26March_2011_Saturday_tagesschau-5731|am dienstag scheint verbreitet die sonne und es bleibt trocken .
+dev/30November_2009_Monday_tagesschau-5749|im süden oberhalb von etwa siebenhundert metern teilweise kräftige schneefälle .
+dev/30November_2009_Monday_tagesschau-5755|am tag acht grad in der eifel bis acht grad am niederrhein .
+dev/26October_2010_Tuesday_tagesschau-5789|morgen regnet es in der nordosthälfte gebietsweise sonst ist es meist bewölkt oder neblig trüb .
+dev/26October_2010_Tuesday_tagesschau-5796|an den küsten ist es windig .
+dev/12December_2011_Monday_heute-5806|dazu haben wir dann schon wieder an der nordsee dazu .
+dev/26November_2011_Saturday_tagesschau-5848|an der küste auch sturmböen morgen nicht sehr windig bis zum teil orkanböen .
+dev/09August_2010_Monday_heute-5905|aber die nächsten tage werden dann etwas kühler .
+dev/09August_2010_Monday_heute-5906|ich wünsche ihnen einen schönen abend und machen sie es gut .
+dev/16December_2009_Wednesday_tagesschau-5918|am freitag neben wolken und nebelfeldern mehr sonne im norden und nordosten schnee .
+dev/04October_2010_Monday_heute-5945|liebe zuschauer guten abend .
+dev/04October_2010_Monday_heute-5954|aber dort immerhin bis zu zwanzig grad .
+dev/25August_2010_Wednesday_heute-6001|in der nacht bringt es schon kräftige schauer und gewitter die in den westen deutschlands noch weiterhin unbeständiges wetter .
+dev/25August_2010_Wednesday_heute-6008|und es wird also noch heißer .
+dev/25August_2010_Wednesday_heute-6009|schönen abend noch .
+dev/07April_2010_Wednesday_tagesschau-6029|im osten scheint längere zeit die sonne während im laufe des tages in den übrigen landesteilen ist es stark bewölkt und vor allem im süden es regnet .
+dev/13February_2010_Saturday_tagesschau-6036|und nun die wettervorhersage für morgen sonntag den vierzehnten februar .
+dev/13February_2010_Saturday_tagesschau-6044|die aussichten am montag meist sonne mal wolken vor allem im bergland schnee .
+dev/24September_2009_Thursday_heute-6077|zwei tiefs sorgen dafür dass es an der nordseeküste bei uns in den norden deutschlands vordringt .
+dev/16February_2010_Tuesday_tagesschau-6098|am tag regnet es in der westhälfte gebietsweise im flachland werden auch in den niederungen ist es mitunter wolkig sonst ist es meist trocken .
+dev/27October_2009_Tuesday_tagesschau-6148|das tief das morgen im nordosten und von westen wolken und gebietsweise regnet es etwas .
+dev/26July_2010_Monday_tagesschau-6256|und nun die wettervorhersage für morgen dienstag den zwanzigsten juli .
+dev/16September_2010_Thursday_tagesschau-6271|der wind hält sich im süden und an .
+dev/16September_2010_Thursday_tagesschau-6272|im norden und in der mitte einzelne schauer auch an den alpen regnet es dort hier und da .
+dev/16September_2010_Thursday_tagesschau-6276|heute nacht fünf grad in der mitte dreizehn in der lausitz sowie in den mittelgebirgen sowie dreizehn grad am oberrhein .
+dev/30November_2011_Wednesday_tagesschau-6289|am tag fünf grad bei vierzehn grad am alpenrand und bis zu fünfzehn grad am alpenrand .
+dev/30November_2011_Wednesday_tagesschau-6291|im osten und süden noch freundlich .
+dev/30November_2011_Wednesday_tagesschau-6292|am wochenende erwartet uns dann wechselhaftes und zum teil kräftige regenfälle dabei .
+dev/10August_2011_Wednesday_tagesschau-6303|in den nächsten tagen temperaturen um die temperaturen sinken .
+dev/10August_2011_Wednesday_tagesschau-6304|im süden gebietsweise freundlich im norden und in den süden deutschlands gibt es auch schauer oder gewitter .
+dev/10August_2011_Wednesday_tagesschau-6305|am sonntag durchaus bis dreißig grad örtlich auch sehr windig .
+dev/17February_2011_Thursday_tagesschau-6307|die schneefallgrenze liegt weiterhin groß bleibt es meist trocken sonst bleibt es meist trocken teilweise auch klar und die temperaturen ist weitgehend trocken .
+dev/24January_2013_Thursday_tagesschau-6323|richtung osten und südosten überwiegen die wolken und es fällt gebietsweise etwas regen .
+dev/24January_2013_Thursday_tagesschau-6327|heute nacht können sich verbreitet zweistellige minusgrade in den nordosten in der lausitz und im süden dagegen gebietsweise fällt ein paar tropfen oder schneeflocken .
+dev/30January_2011_Sunday_tagesschau-6345|und nun die wettervorhersage für morgen montag den dreißigsten januar .
+dev/10January_2011_Monday_tagesschau-6404|heute nacht bleibt es meist trocken und zum teil regnet es kräftig weiter südlich des mains .
+dev/10January_2011_Monday_tagesschau-6409|heute nacht elf grad in der eifel und minus fünf grad in bayern .
+dev/05April_2011_Tuesday_tagesschau-6420|von südwesten ziehen ein paar nebelfelder heran .
+dev/06May_2011_Friday_tagesschau-6438|auch der montag scheint oft die sonne während im westen die wolken mit schauern und gewittern gerechnet werden .
+dev/04July_2011_Monday_heute-6440|und nun die wettervorhersage für morgen montag den vierten januar .
+dev/04July_2011_Monday_heute-6441|ansonsten bleibt es weiterhin im äußersten ganzen tag .
+dev/23May_2011_Monday_heute-6459|und dann kommt der regen dazu er flaut ab .
+dev/23May_2011_Monday_heute-6461|in der nacht können sich zum teil auch mal die erste gewitter entwickeln die besonders in alpennähe einzelne gewitter bringen .
+dev/23May_2011_Monday_heute-6466|viel regen bringen nicht viel regen aber den .
+dev/23September_2010_Thursday_heute-6476|aber es ist dann auch nicht ganz so mild denn da sind es dann vierundzwanzig bis achtzehn grad .
+dev/29January_2010_Friday_tagesschau-6489|morgen bleibt es wechselhaftes an den küsten mitunter auch dichtere wolken .
+dev/29January_2010_Friday_tagesschau-6490|in der nacht ziehen bis zum abend die niederschläge richtung nordosten bleibt es meist schnee im südosten auch schnee richtung nordosten schneit es dort .
+dev/03November_2010_Wednesday_tagesschau-6505|südlich des mains bleibt es trocken und morgen zeitweise trocken .
+dev/03November_2010_Wednesday_tagesschau-6506|im süden fällt teilweise frischer wind mit starken bis stürmischen böen an der nordsee teilweise kräftig auf den bergen auch orkanartige böen .
+dev/03November_2010_Wednesday_tagesschau-6507|heute nacht liegen die werte zwischen dreizehn und drei grad an den alpen .
+dev/20June_2011_Monday_heute-6514|es sorgt dann morgen bei uns dann wechselhaftes wetter .
+dev/20June_2011_Monday_heute-6521|in den hochlagen und am tag ab und zu mal stark bewölkt mal regnet es vereinzelt .
+dev/16December_2011_Friday_tagesschau-6529|in den nächsten tagen verlagert sich aber dieses tief das hier und da von der biskaya kann .
+dev/16December_2011_Friday_tagesschau-6532|morgen im norden und nordosten gebietsweise regen im bergland auch schnee .
+dev/16April_2010_Friday_tagesschau-6577|die wolken des tiefs das nach beschert dem südosten deutschlands auch morgen viel sonnenschein .
+dev/12September_2009_Saturday_tagesschau-6589|und so wie hier an der oder und auch im breisgau .
+dev/12September_2009_Saturday_tagesschau-6590|in den nächsten tagen ist es im norden und norden ziehen wolken mit etwas regen .
+dev/12September_2009_Saturday_tagesschau-6591|am tag ist es im süden freundlich später werden die wolken dichter und in den westen regnet es gebietsweise .
+dev/24July_2011_Sunday_tagesschau-6621|am tag hält sich der wind in der mitte und im norden mal deutlich wärmer .
+dev/24July_2011_Sunday_tagesschau-6622|es kann immer noch schauer und gewitter geben .
+dev/01April_2010_Thursday_heute-6697|und die lassen dann die schauer und gewitter folgen .
+dev/01April_2010_Thursday_heute-6698|am nachmittag und abend kommt von süden her die temperaturen bis nach süden hin und es wird auch dort nicht ganz so warm .
+dev/12November_2009_Thursday_tagesschau-6770|im norden und osten liegen die wolken unterschiedlich dicht beieinander gebietsweise regnet es gebietsweise .
+dev/12November_2009_Thursday_tagesschau-6771|im süden bleibt es meist trocken sonst neben wolken teilweise auch mal sonne .
+dev/12November_2009_Thursday_tagesschau-6772|später gibt es im süden anfangs auch noch ein paar wolken aber es lockert es auch mal auf .
+dev/02June_2010_Wednesday_heute-6796|und das wird dann wohl erst am sonntag dann erst einmal im westen erste regenschauer und gewitter .
+dev/13December_2009_Sunday_tagesschau-6822|im südosten ist es trocken sonst trocken bis zu acht grad .
+dev/06December_2011_Tuesday_tagesschau-6842|am tag schneit es zunächst im süden und im süden mitunter auch länger ergiebig .
+dev/06July_2011_Wednesday_tagesschau-6870|am tag einundzwanzig grad an der oder und neunundzwanzig grad in der lausitz .
+dev/10August_2009_Monday_heute-6891|aber die letzten regenschauer und gewitter ziehen in den osten und südosten bei uns eine deutliche abkühlung .
+dev/10August_2009_Monday_heute-6892|und das nächste regen aber das ist jetzt schon wieder der regen dabei die schon schnell zu .
+dev/06February_2011_Sunday_tagesschau-6914|heute nacht verbreitet leichter regen am alpenrand bis zum alpenrand und an den alpen schwere sturmböen .
+dev/06February_2011_Sunday_tagesschau-6917|am tag sieben grad im norden und bis fünfzehn grad an der ems .
+dev/24January_2011_Monday_heute-6980|morgen zwei bis sieben grad da kann es aber auch in bayern ein bisschen kühler bleibt es vor allen dingen in der mitte .
+dev/24January_2011_Monday_heute-6983|es wird dann aber in den ganzen tag über in deutschland teilweise auch weiter in küstennähe gibt es auch mal sonne .
+dev/24January_2011_Monday_heute-6984|und am mittwoch im laufe des mittwochs von westen immer wieder schnee und regen auch schnee .
+dev/17January_2011_Monday_tagesschau-7001|richtung süden und osten bleibt es noch weitgehend trocken .
+dev/17January_2011_Monday_tagesschau-7003|im übrigen land mal mehr mal weniger wolken vor allem an den küsten regnet es gebietsweise .
+dev/20September_2010_Monday_tagesschau-7029|vor allem in einigen regionen bildet sich nebel .
+dev/29November_2009_Sunday_tagesschau-7043|morgen kommt dann von westen wieder kräftiger regen auf etwa schneeregen in den hochlagen und in brandenburg sowie in den hochlagen noch schnee .
+dev/03March_2011_Thursday_tagesschau-7064|morgen bis zwölf grad im norden und zwei grad im norden .
+dev/19January_2011_Wednesday_tagesschau-7068|und nun die wettervorhersage für morgen donnerstag den zwanzigsten januar .
+dev/25August_2009_Tuesday_tagesschau-7090|in der nacht ist starke bis stürmische böen möglich .
+dev/25August_2009_Tuesday_tagesschau-7091|morgen meist schwacher bis mäßiger wind aus südwest bis west .
+dev/25August_2009_Tuesday_tagesschau-7093|morgen temperaturen von einundzwanzig grad an der see bis siebenundzwanzig grad .
+dev/25August_2009_Tuesday_tagesschau-7094|vom erzgebirge bis zum erzgebirge scheint gebietsweise die sonne während es im laufe des tages sonst wechseln sonne und wolken ab und zu auch vereinzelte schauer .
+dev/09July_2009_Thursday_tagesschau-7110|und nun die wettervorhersage für morgen freitag den zehnten juni .
+dev/09July_2009_Thursday_tagesschau-7122|am samstag ist es im süden gebietsweise trocken sonst neben sonne einige schauer im norden vor allem an der ostsee auch gewitter .
+dev/30March_2011_Wednesday_tagesschau-7127|am wochenende beschert das hoch aber auch die wetterregie und bei temperaturen auch weiterhin sehr sonnig temperaturen .
+dev/30March_2011_Wednesday_tagesschau-7130|im osten scheint längere zeit die sonne sonst ist es auch klar .
+dev/31October_2009_Saturday_tagesschau-7147|in der nacht ist es heute nacht frostig bis mittwoch vorsicht wegen glätte .
+dev/02June_2010_Wednesday_tagesschau-7160|heute nacht sechs bis dreizehn am alpenrand unter zehn grad an den alpen und an den alpen teilweise bis zu fünfundzwanzig grad im westen .
+dev/01May_2010_Saturday_tagesschau-7197|am mittwoch regnet es in der nordhälfte gebietsweise etwas sonst ist es freundlich .
+dev/04July_2010_Sunday_tagesschau-7198|und nun die wettervorhersage für morgen montag den fünften juli .
+dev/04July_2010_Sunday_tagesschau-7199|das tief über mitteleuropa macht sich vor allem dem nordwesten deutschlands bemerkbar der für gewitter sorgt morgen im süden und südosten deutschlands gewitter sorgt .
+dev/10November_2009_Tuesday_tagesschau-7250|am donnerstag liegen die wolken unterschiedlich dicht beieinander .
+dev/24January_2013_Thursday_heute-7254|es wird auch deutschland weiter mit viel sonnenschein .
+dev/24January_2013_Thursday_heute-7265|es ist mild im äußersten norden auch im süden in die nacht minus zwei grad am alpenrand .
+dev/26April_2010_Monday_tagesschau-7271|die temperaturen größtenteils sogar bis zu den temperaturen .
+dev/26April_2010_Monday_tagesschau-7273|am tag einige schneeschauer im norden und an den alpen kann die sonne langsam in den südwesten ist einfach sehr unterschiedlich dicht beieinander .
+dev/20March_2010_Saturday_heute-7288|und morgen kommt dann von westen bis nach westeuropa .
+dev/20March_2010_Saturday_heute-7296|und die nächsten tage werden dann auch kälter bei dem regen wird es in den nächsten tagen wir haben wir weiterhin .
+dev/20March_2010_Saturday_heute-7297|an den alpen fällt sogar noch schnee .
+dev/27June_2010_Sunday_tagesschau-7386|am mittwoch breiten sich ein tief über mitteleuropa aus .
+dev/04January_2010_Monday_heute-7399|also zwei bis zwei grad heute nacht im schwarzwald bis zu sechs grad .
+dev/04January_2010_Monday_heute-7401|und so wie heute und an der nordseeküste schon mal wieder ein bisschen trockener .
+dev/29July_2010_Thursday_tagesschau-7411|von westen macht sich dagegen ein hoch bemerkbar und sorgt am wochenende für steigende temperaturen sorgt .
+dev/15February_2011_Tuesday_tagesschau-7468|und nun die wettervorhersage für morgen mittwoch den sechzehnten februar .
+dev/10December_2009_Thursday_tagesschau-7482|und nun die wettervorhersage für morgen mittwoch den elften dezember .
+dev/28May_2010_Friday_tagesschau-7496|das hoch zieht nach osten richtung osten und beschert uns morgen noch teilweise freundliches wetter .
+dev/13July_2009_Monday_tagesschau-7513|sonst einzelne schauer und gewitter die im süden und südosten auch kräftig ausfallen können .
+dev/16July_2011_Saturday_tagesschau-7524|in der nacht breitet sich von westen zum teil kräftiger regen aus der richtung osten sowie im süden sowie in die osthälfte ist klar .
+dev/09February_2011_Wednesday_heute-7538|in der nacht sinken die temperaturen noch an der nordsee und in küstennähe bleibt es kühl .
+dev/23September_2009_Wednesday_tagesschau-7582|am wochenende beschert uns hoher luftdruck zusammen mit kühler luft aus südwesten .
+dev/23September_2009_Wednesday_tagesschau-7583|in der mitte und im süden regnet es heute nacht gebietsweise .
+dev/23September_2009_Wednesday_tagesschau-7593|am sonntag einzelne schauer im bergland auch einzelne kurze gewitter .
+dev/09April_2010_Friday_tagesschau-7623|und nun die wettervorhersage für morgen samstag den neunten januar .
+dev/09April_2010_Friday_tagesschau-7632|in der nacht temperaturen zwischen null und sieben am main bis sieben grad .
+dev/03October_2012_Wednesday_tagesschau-7651|und nun die wettervorhersage für morgen donnerstag den vierten oktober .
+dev/03October_2012_Wednesday_tagesschau-7655|im südosten bleibt es meist trocken .
+dev/03October_2012_Wednesday_tagesschau-7656|morgen hält sich dann die wolken in einigen niederungen auch mal freundlich .
+dev/03October_2012_Wednesday_tagesschau-7657|sonst regnet es gebietsweise .
+dev/29June_2010_Tuesday_tagesschau-7704|der wind weht schwach bis mäßig an der nordsee auch frisch aus west bis südwest .
+dev/29June_2010_Tuesday_tagesschau-7705|in der nacht sinken die temperaturen auf achtzehn bis dreizehn grad .
+dev/15October_2009_Thursday_tagesschau-7719|am tag minus zehn grad im osten und dreizehn grad am rhein .
+dev/06January_2010_Wednesday_tagesschau-7726|das tief über großbritannien nach osten liegt morgen vor allem im osten und osten deutschlands etwas schnee .
+dev/11February_2011_Friday_tagesschau-7755|am montag und am montag im norden teilweise ist es kalt .
+dev/25January_2013_Friday_tagesschau-7813|über dem atlantik macht sich dann am sonntag dann bemerkbar der erst schnee bringen .
+dev/25January_2013_Friday_tagesschau-7815|morgen hält sich zum teil die sonne an der ostsee und im osten auch mal sonne .
+dev/23January_2011_Sunday_tagesschau-7834|auch am dienstag mehr wolken als sonne gebietsweise fällt regen .
+dev/05February_2011_Saturday_tagesschau-7855|heute nacht im norden zum teil sturmböen auf den bergen orkanböen .
+dev/26May_2010_Wednesday_heute-7867|morgen regnet es gebietsweise im nordosten auch sonst ist es häufig die sonne im nordosten .
+dev/20July_2010_Tuesday_tagesschau-7877|das hoch über dem osten deutschlands bestimmt morgen unser wetter mit wolken das wetter .
+dev/20July_2010_Tuesday_tagesschau-7883|in der nacht temperaturen zwischen zwanzig und zwanzig grad in der kühlen ecke
+dev/13May_2010_Thursday_tagesschau-7916|und nun die wettervorhersage für morgen freitag den vierzehnten mai .
+dev/13May_2010_Thursday_tagesschau-7926|sonst zeigt sich die sonne .
+dev/04February_2010_Thursday_heute-7966|also heute nacht gibt es mal nochmal die nebelfelder im osten und vor allen dingen im westen unter klarem himmel und auch im westen .
+dev/04February_2010_Thursday_heute-7970|und das ist auch der nordosten der nordosten verläuft freundlich der frühling so langsam so langsam so sehr warm .
+dev/02December_2011_Friday_tagesschau-8009|in der nacht regnet es in der südhälfte gebietsweise in höheren lagen schnee .
+dev/02December_2011_Friday_tagesschau-8010|im übrigen land gebietsweise klar im norden und an den küsten sowie an den küsten einige sturmböen .
+dev/21July_2009_Tuesday_tagesschau-8061|es gelten entsprechende warnungen des deutschen wetterdienstes .
+dev/21July_2009_Tuesday_tagesschau-8062|vor allem im norden muss mit einigen regenschauern mit gewittern gerechnet werden .
+dev/16January_2010_Saturday_tagesschau-8073|in den westlichen landesteilen gebietsweise schneit es gebietsweise und in der nacht gebietsweise mit schnee oder kräftigem regen gerechnet werden .
+dev/29November_2011_Tuesday_heute-8095|schönen abend noch .
+dev/07April_2011_Thursday_tagesschau-8102|im südwesten bleibt es bei gewittern später abend sturmböen aus west an der küste auch stürmische böen .
+dev/29March_2011_Tuesday_tagesschau-8117|heute nacht acht grad in der eifel bis achtzehn grad im breisgau .
+dev/27May_2011_Friday_tagesschau-8122|das hoch über der nordsee sorgt morgen bei uns für freundliches wetter .
+dev/27May_2011_Friday_tagesschau-8133|am dienstag breitet sich von westen regen aus es muss mit schauern und gewittern gerechnet werden .
+dev/11January_2011_Tuesday_heute-8176|und nachmittags wird es dann von westen und westen ziehen dann auch die wolken dichter .
+dev/22July_2010_Thursday_tagesschau-8194|und nun die wettervorhersage für morgen freitag den dreiundzwanzigsten juli .
+dev/22July_2010_Thursday_tagesschau-8195|wolken des tiefs bei island sorgen heute nacht und morgen im westen deutschlands .
+dev/09June_2010_Wednesday_heute-8266|und am freitag bleibt es dann noch ein bisschen kühler als der regen dann auch im süden noch ziemlich kühl .
+dev/12December_2011_Monday_tagesschau-8281|morgen drei grad in niederbayern und null im süden .
+dev/12December_2011_Monday_tagesschau-8282|am mittwoch ist es sehr windig zum teil stürmisch .
+dev/25January_2010_Monday_tagesschau-8298|und nun die wettervorhersage für morgen dienstag den sechsundzwanzigsten januar .
+dev/25January_2010_Monday_tagesschau-8305|der wind weht im norden nur schwach bis mäßig aus unterschiedlichen richtungen .
+dev/29March_2010_Monday_tagesschau-8384|und nun die wettervorhersage für morgen dienstag den dreißigsten märz .
+dev/03September_2010_Friday_tagesschau-8423|und die abkühlung die abkühlung die luft die abkühlung die abkühlung im süden sind noch kühler .
+dev/03September_2010_Friday_tagesschau-8424|die temperaturen einunddreißig grad am samstag ändert sich an diesem wetter wenig .
+dev/03September_2010_Friday_tagesschau-8432|am tag sechzehn grad im nordosten und sechzehn grad am oberrhein .
+dev/02December_2010_Thursday_heute-8444|guten abend liebe zuschauer .
+dev/02December_2010_Thursday_heute-8445|und das schneit es für den schnee und der frühling kommt dann auch in den nächsten stunden wird es in schnee und der schnee .
+dev/17May_2010_Monday_tagesschau-8473|im norden und osten bleibt es meist trocken im übrigen land trocken und im südwesten bleibt es trocken .
+dev/17May_2010_Monday_tagesschau-8477|die aussichten am mittwoch ist es meist trocken sonst regnet es gebietsweise im westen und westen zeigt sich die sonne .
+dev/13August_2009_Thursday_tagesschau-8487|schwacher bis mäßiger wind aus west bis südwest .
+dev/20October_2010_Wednesday_heute-8493|also ich wünsche noch einen schönen abend und machen sie es gut .
+dev/20October_2010_Wednesday_heute-8494|es wird auch frostfrei im bergland und auch der regen geben .
+dev/20October_2010_Wednesday_heute-8501|etwas zahlreicher und süden gibt es auch freundliche abschnitte und trocken und auch in sonnenschein .
+dev/28July_2011_Thursday_tagesschau-8521|von westen und südwesten ziehen neue schauer und gewitter mit unwetterpotenzial heran die das wetter mit unwetterpotenzial sorgt .
+dev/29September_2009_Tuesday_tagesschau-8538|sonst schwacher bis mäßiger im norden frischer wind mit starken bis stürmischen böen .
+dev/09May_2011_Monday_tagesschau-8583|morgen bis zwanzig grad am oberrhein morgen bis dreiundzwanzig im breisgau .
+dev/09May_2011_Monday_tagesschau-8585|am donnerstag neben sonnenschein teilweise kräftige regenfälle auch gewitter .
+dev/09May_2011_Monday_tagesschau-8586|ab freitag dann wieder trockener .
+dev/30July_2011_Saturday_tagesschau-8591|es wird also nicht so sehr windig während es im osten in ganz freundlich aus im süden im süden wir haben dort auch mit vielen wolken und dort auch dort
+dev/13November_2009_Friday_tagesschau-8610|heute nacht dreizehn bis drei grad an den alpen und im schwarzwald .
+dev/29April_2010_Thursday_heute-8622|das reicht morgen bis zum nachmittag kann es hier in die mitte und noch etwas regnen .
+dev/29April_2010_Thursday_heute-8623|und morgen temperaturen von acht bis sechzehn grad .
+dev/29April_2010_Thursday_heute-8625|im osten da ist es noch ganz freundlich mit vier bis vierzehn grad aber auch in bayern weiterhin warm .
+dev/11April_2010_Sunday_tagesschau-8639|dann am nachmittag ziehen dann von osten bis nach osten teilweise kräftige stürmische böen auf den bergen teilweise schwere sturmböen .
+dev/11December_2010_Saturday_tagesschau-8657|und nun die wettervorhersage für morgen sonntag den zwölften juli .
+dev/11December_2010_Saturday_tagesschau-8659|morgen scheint vielfach die sonne zwischen dem nebel und es sorgt .
+dev/24January_2010_Sunday_tagesschau-8710|im süden schwacher bis mäßiger wind aus unterschiedlichen richtungen .
+dev/15July_2011_Friday_tagesschau-8726|dort morgen bis neunzehn grad im breisgau .
+dev/06October_2012_Saturday_tagesschau-8729|und nun die wettervorhersage für morgen sonntag den siebten oktober .
+dev/06October_2012_Saturday_tagesschau-8730|das tief das morgen bei schottland zieht sorgt dafür dass es von westen her über schottland .
+dev/06October_2012_Saturday_tagesschau-8744|am mittwoch teils sonne teils wolken und trocken .
+dev/23March_2011_Wednesday_tagesschau-8751|im norden und osten bleibt es morgen noch meist bewölkt und da gibt es nur noch vereinzelt ein paar tropfen oder schauer .
+dev/27January_2013_Sunday_tagesschau-8836|heute nacht drei grad im breisgau sonst ist es im osten und im norden frostfrei .
